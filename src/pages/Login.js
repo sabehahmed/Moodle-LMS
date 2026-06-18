@@ -36,7 +36,7 @@ export default function Login() {
         {/* Logo */}
         <div className="flex items-center justify-center gap-3 mb-8">
           <div className="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center text-white text-lg">🎓</div>
-          <span className="text-xl font-semibold text-gray-900">Campus<span className="text-blue-600">Link</span></span>
+          <span className="text-xl font-semibold text-gray-900">skill<span className="text-blue-600">Bridge</span></span>
         </div>
 
         {/* Badges */}
@@ -86,11 +86,11 @@ export default function Login() {
           </div>
 
           <button
-            onClick={() => handleLogin('campuslink')}
+            onClick={() => handleLogin('skillBridge')}
             disabled={loading}
             className="w-full border border-gray-200 hover:bg-gray-50 text-gray-800 font-medium py-2.5 rounded-xl text-sm transition disabled:opacity-50"
           >
-            {loading && destination === 'campuslink' ? 'Connexion...' : '🎓 CampusLink (Badges & Évaluations)'}
+            {loading && destination === 'skillBridge' ? 'Connexion...' : '🎓 skillBridge (Badges & Évaluations)'}
           </button>
         </div>
 
